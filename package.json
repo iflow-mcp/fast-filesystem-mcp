@@ -1,5 +1,5 @@
 {
-  "name": "fast-filesystem-mcp",
+  "name": "@iflow-mcp/fast-filesystem-mcp",
   "version": "3.5.1",
   "description": "Fast Filesystem MCP Server - Advanced file operations with Auto-Chunking, Sequential Reading, complex file operations (copy, move, delete, batch, compress), optimized for Claude Desktop",
   "main": "dist/index.js",
